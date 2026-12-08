@@ -184,7 +184,7 @@ importers:
         version: 3.1170.0
       '@google-cloud/kms':
         specifier: ^6.0.0
-        version: 6.3.0(supports-color@7.2.0)
+        version: 6.5.0(supports-color@7.2.0)
       abitype:
         specifier: ^1.1.1
         version: 1.3.0(typescript@7.0.2)
@@ -538,8 +538,8 @@ packages:
     cpu: [x64]
     os: [win32]
 
-  '@google-cloud/kms@6.3.0':
-    resolution: {integrity: sha512-hL0J9fZ5TqGLxGH3KE1GuAEEm9Z8+jPFoqR0R46lpS3A/NmoS0p0M4BMBaE7Zev+l5xMmZfveJkNKo4lV/KLEw==}
+  '@google-cloud/kms@6.5.0':
+    resolution: {integrity: sha512-gK/yTr81GEBRD73lHWvnEjmiBhExRnr/ChIXKhJFaRdCWOf7tZhzCtIJDNxI/KxeDDX4NAl0ep9S9Wh/E6P/hA==}
     engines: {node: '>=22'}
 
   '@grpc/grpc-js@1.14.7':
@@ -1792,7 +1792,7 @@ snapshots:
   '@esbuild/win32-x64@0.28.1':
     optional: true
 
-  '@google-cloud/kms@6.3.0(supports-color@7.2.0)':
+  '@google-cloud/kms@6.5.0(supports-color@7.2.0)':
     dependencies:
       google-gax: 6.17.0(supports-color@7.2.0)
     transitivePeerDependencies:
